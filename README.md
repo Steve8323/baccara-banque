@@ -18,7 +18,7 @@ From the repository root, run the following in a POSIX shell.
 
 ## Status
 
-These are AI-assisted research preprints with internal checks. Each paper identifies earlier work and states the scope of its contribution. Neither publication priority nor external peer review is claimed.
+These research preprints have been checked internally. Each paper identifies earlier work and states the scope of its contribution. Neither publication priority nor external peer review is claimed.
 
 ## Reproduction
 
