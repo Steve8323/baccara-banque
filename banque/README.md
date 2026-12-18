@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Equilibrium certificates
 
-In a six-deck game the need for a shared plan switches at least five times as the stake split changes. Exact response bounds separate team play from three-way equilibrium.
+At equal stakes in six-deck baccara banque, Banker's exact security value against two cooperating Players rounds to 0.853518003855% of the combined stakes.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/banque) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 
