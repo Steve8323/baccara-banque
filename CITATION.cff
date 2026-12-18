@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the source revision used."
+title: "Six-deck baccara banque"
+authors:
+  - given-names: Steven
+    family-names: Hou
+date-released: 2026-12-18
+version: "1.0"
+repository-code: "https://github.com/Steve8323/baccara-banque"
+url: "https://stevehou.com/work/game-theory/2026-12-18"
+license:
+  - MIT
+  - CC-BY-4.0

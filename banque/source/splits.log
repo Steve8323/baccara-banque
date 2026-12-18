@@ -1,0 +1,65 @@
+1/10 cuts 120 pivots 512 plans 1 security % 1.12631258131 active/mixed/rank/columns/full rank/conditional difference 1 12 13 13 True False
+  disjoint witness (4, '23')
+  policies [(0.11613147903590282, (0, 0, 0, 1, 1)), (0.8838685209640972, (1, 0, 0, 1, 1))]
+  conditional 4 23 [0.0, 0.621612101412691]
+  conditional 5 23 [1.0, 0.034200478132142276]
+  conditional 6 14 [1.0, 0.11365583187796159]
+  conditional 6 23 [1.0, 0.0]
+  conditional 7 14 [1.0, 0.0]
+  conditional 7 23 [1.0, 0.0]
+  conditional 8 14 [1.0, 0.8048856238226468]
+  conditional 8 23 [1.0, 0.0]
+  conditional 9 23 [1.0, 0.596959031983105]
+  conditional 10 14 [0.0, 0.7983388721183958]
+2/10 cuts 65 pivots 463 plans 2 security % 1.00782070072 active/mixed/rank/columns/full rank/conditional difference 2 8 9 9 True True
+3/10 cuts 32 pivots 308 plans 1 security % 0.93170912192 active/mixed/rank/columns/full rank/conditional difference 1 6 7 7 True False
+  disjoint witness (0, '05')
+  policies [(0.9652772434665255, (1, 0, 0, 1, 1)), (0.02175584520414477, (1, 1, 0, 1, 1)), (0.012966911329329719, (1, 1, 1, 1, 1))]
+  conditional 0 05 [0.8636078544472086, 1.0, 1.0]
+  conditional 0 69 [0.0, 1.0, 1.0]
+  conditional 1 14 [0.0, 1.0, 1.0]
+  conditional 1 23 [0.0, 1.0, 1.0]
+  conditional 3 14 [0.40083662223852007, 1.0, 1.0]
+  conditional 6 14 [0.2102546174899213, 0.0, 0.0]
+  conditional 7 05 [1.0, 0.0, 0.0]
+  conditional 7 69 [1.0, 0.0, 0.0]
+  conditional 7 78 [1.0, 0.0, 0.0]
+  conditional 8 14 [1.0, 0.0, 0.0]
+  conditional 8 23 [0.8061359676274656, 0.0, 0.0]
+  conditional 10 14 [0.6950034544633298, 1.0, 1.0]
+  conditional 10 23 [0.0, 1.0, 1.0]
+4/10 cuts 63 pivots 618 plans 3 security % 0.87569852598 active/mixed/rank/columns/full rank/conditional difference 3 8 9 9 True True
+5/10 cuts 39 pivots 447 plans 1 security % 0.85351800385 active/mixed/rank/columns/full rank/conditional difference 1 7 8 8 True False
+  disjoint witness (2, '05')
+  policies [(0.6935264331432814, (1, 0, 0, 1, 1)), (0.3064735668567186, (1, 1, 0, 1, 1))]
+  conditional 1 05 [0.7116392651783413, 1.0]
+  conditional 2 05 [0.0, 1.0]
+  conditional 2 69 [0.0, 1.0]
+  conditional 2 78 [0.03499050471790427, 1.0]
+  conditional 6 69 [1.0, 0.9418119491890353]
+  conditional 7 05 [1.0, 0.11126182554888812]
+  conditional 9 05 [0.7152000714471322, 1.0]
+  conditional 10 14 [0.9719905955536792, 0.0]
+6/10 cuts 47 pivots 509 plans 2 security % 0.87270465319 active/mixed/rank/columns/full rank/conditional difference 2 8 9 9 True True
+  disjoint witness (2, '69')
+  policies [(0.5441106547426352, (1, 0, 0, 1, 1)), (0.45588934525736485, (1, 1, 0, 1, 1))]
+  conditional 2 69 [0.0, 0.4373776722602755]
+  conditional 6 69 [1.0, 0.473374278263391]
+  conditional 7 05 [1.0, 0.13001978977919615]
+  conditional 7 78 [1.0, 0.0]
+  conditional 10 14 [0.8340691187682604, 0.0]
+7/10 cuts 34 pivots 180 plans 2 security % 0.92863201216 active/mixed/rank/columns/full rank/conditional difference 2 6 7 7 True True
+  disjoint witness (3, '05')
+  policies [(0.5441106547426352, (1, 0, 0, 1, 1)), (0.45588934525736485, (1, 1, 0, 1, 1))]
+  conditional 3 05 [0.2989285569328431, 1.0]
+  conditional 6 69 [0.43003748802007463, 0.0]
+  conditional 7 05 [0.20700476408197993, 0.0]
+  conditional 7 69 [1.0, 0.0]
+  conditional 7 78 [1.0, 0.0]
+  conditional 10 14 [0.8323809052589041, 0.0]
+8/10 cuts 33 pivots 247 plans 2 security % 1.00589188183 active/mixed/rank/columns/full rank/conditional difference 2 6 7 7 True True
+  disjoint witness (6, '05')
+  policies [(0.4698870520698013, (1, 0, 0, 1, 1)), (0.5301129479301987, (1, 1, 0, 1, 1))]
+  conditional 6 05 [0.8014205924587082, 1.0]
+  conditional 10 69 [1.0, 0.6095999340269341]
+9/10 cuts 22 pivots 240 plans 2 security % 1.12728208428 active/mixed/rank/columns/full rank/conditional difference 2 4 5 5 True True
